@@ -1,0 +1,69 @@
+.address-search-container {
+  display: flex !important;
+  align-items: center !important;
+  position: relative !important;
+  width: 100% !important;
+}
+
+/* Overriding Mapbox default styles for a premium look */
+.address-search-container :global(mapbox-search-box),
+.address-search-container :global(.mapboxgl-search-box) {
+  width: 100% !important;
+}
+
+.address-search-container :global(.mapboxgl-search-box-input) {
+  display: block !important;
+  width: 100% !important;
+  height: 3.5rem !important;
+  padding-left: 1.25rem !important;
+  background-color: var(--color-neutral-0) !important;
+  border: 1px solid var(--color-neutral-200) !important;
+  border-radius: var(--radius-xl) !important;
+  font-family: var(--font-family-primary) !important;
+  font-size: var(--font-size-sm) !important;
+  color: var(--color-neutral-900) !important;
+  box-shadow: var(--shadow-sm) !important;
+  outline: none !important;
+}
+
+.address-search-container :global(.mapboxgl-search-box-input:focus) {
+  border-color: var(--color-primary-400) !important;
+  box-shadow: 0 0 0 3px var(--color-primary-50) !important;
+}
+
+/* Hide Mapbox internal icons */
+.address-search-container :global(.mapboxSearch-glass-icon),
+.address-search-container :global(.mapboxSearch-clear-icon),
+.address-search-container :global(.mapbox-search-box-clear),
+.address-search-container :global(.mapboxgl-ctrl-geocoder--icon) {
+  display: none !important;
+}
+
+/* Suggestion List dropdown */
+.address-search-container :global(.mapboxgl-search-suggestion-list) {
+  position: absolute !important;
+  top: 100% !important;
+  left: 0 !important;
+  width: 100% !important;
+  margin-top: 4px !important;
+  background-color: var(--color-neutral-0) !important;
+  border: 1px solid var(--color-neutral-200) !important;
+  border-radius: var(--radius-xl) !important;
+  box-shadow: var(--shadow-xl) !important;
+  z-index: 9999 !important;
+  overflow: hidden !important;
+}
+
+.address-search-container :global(.mapboxgl-search-suggestion) {
+  padding: 0.75rem 1.25rem !important;
+  font-size: var(--font-size-sm) !important;
+  color: var(--color-neutral-700) !important;
+  cursor: pointer !important;
+  transition: background-color 0.2s !important;
+}
+
+.address-search-container :global(.mapboxgl-suggestion-active),
+.address-search-container :global(.mapboxgl-search-suggestion:hover) {
+  background-color: var(--color-neutral-50) !important;
+  color: var(--color-primary-600) !important;
+}

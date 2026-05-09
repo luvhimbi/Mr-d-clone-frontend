@@ -1,0 +1,166 @@
+/* ============================================================
+   LOGIN PAGE STYLES
+   ============================================================ */
+
+.login-page {
+  animation: form-enter var(--duration-moderate) var(--ease-out);
+}
+
+@keyframes form-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-page__role-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wider);
+  margin-bottom: var(--space-4);
+}
+
+.login-page__role-badge--customer {
+  background-color: var(--color-primary-50);
+  color: var(--color-primary-600);
+}
+
+.login-page__role-badge--merchant {
+  background-color: var(--color-success-50);
+  color: var(--color-success-600);
+}
+
+.login-page__role-badge--driver {
+  background-color: var(--color-info-50);
+  color: var(--color-info-600);
+}
+
+.login-page__role-badge--admin {
+  background-color: var(--color-warning-50);
+  color: var(--color-warning-600);
+}
+
+.login-page__title {
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-neutral-900);
+  margin-bottom: var(--space-1-5);
+}
+
+.login-page__subtitle {
+  font-size: var(--font-size-base);
+  color: var(--color-neutral-500);
+  margin-bottom: var(--space-8);
+}
+
+/* ── Form ── */
+
+.login-page__form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.login-page__form-extras {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.login-page__remember {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  cursor: pointer;
+}
+
+.login-page__remember input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-primary-500);
+  cursor: pointer;
+}
+
+.login-page__remember-text {
+  font-size: var(--font-size-sm);
+  color: var(--color-neutral-600);
+}
+
+.login-page__forgot {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-primary-500);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color var(--duration-fast) var(--ease-default);
+}
+
+.login-page__forgot:hover {
+  color: var(--color-primary-600);
+  text-decoration: underline;
+}
+
+
+
+/* ── Register CTA ── */
+
+.login-page__register-cta {
+  text-align: center;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-neutral-150);
+  margin-top: var(--space-2);
+}
+
+.login-page__register-text {
+  font-size: var(--font-size-sm);
+  color: var(--color-neutral-500);
+}
+
+.login-page__register-link {
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary-500);
+  text-decoration: none;
+  transition: color var(--duration-fast) var(--ease-default);
+}
+
+.login-page__register-link:hover {
+  color: var(--color-primary-600);
+  text-decoration: underline;
+}
+
+/* ── Error Alert ── */
+
+.login-page__alert {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-3-5) var(--space-4);
+  background-color: var(--color-error-50);
+  border: 1px solid var(--color-error-100);
+  border-radius: var(--radius-lg);
+  animation: form-enter var(--duration-fast) var(--ease-out);
+}
+
+.login-page__alert-icon {
+  flex-shrink: 0;
+  color: var(--color-error-500);
+  margin-top: 1px;
+}
+
+.login-page__alert-text {
+  font-size: var(--font-size-sm);
+  color: var(--color-error-600);
+  line-height: var(--line-height-normal);
+}

@@ -1,0 +1,51 @@
+/* ============================================================
+   SELECT COMPONENT STYLES
+   ============================================================ */
+
+.form-select__input {
+  width: 100%;
+  height: 46px;
+  padding: 0 var(--space-10) 0 var(--space-4);
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-base);
+  color: var(--color-neutral-900);
+  background-color: var(--color-neutral-0);
+  border: 1.5px solid var(--color-neutral-300);
+  border-radius: var(--radius-lg);
+  outline: none;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%23737373' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right var(--space-4) center;
+  transition:
+    border-color var(--duration-fast) var(--ease-default),
+    box-shadow var(--duration-fast) var(--ease-default);
+}
+
+.form-select__input:hover:not(:focus):not(:disabled) {
+  border-color: var(--color-neutral-400);
+}
+
+.form-select__input:focus {
+  border-color: var(--color-primary-500);
+  box-shadow: var(--shadow-focus);
+}
+
+.form-select__input:disabled {
+  background-color: var(--color-neutral-100);
+  color: var(--color-neutral-500);
+  cursor: not-allowed;
+}
+
+.form-select__input--error {
+  border-color: var(--color-error-500);
+}
+
+.form-select__input--error:focus {
+  box-shadow: var(--shadow-focus-error);
+}
+
+.form-select__input--placeholder {
+  color: var(--color-neutral-400);
+}

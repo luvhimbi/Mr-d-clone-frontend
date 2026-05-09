@@ -1,0 +1,100 @@
+/* ============================================================
+   LOGO COMPONENT STYLES
+   ============================================================ */
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  text-decoration: none;
+  user-select: none;
+}
+
+.logo__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  background-color: var(--color-primary-500);
+  border-radius: var(--radius-xl);
+  flex-shrink: 0;
+  transition: transform var(--duration-normal) var(--ease-bounce);
+}
+
+.logo:hover .logo__icon {
+  transform: scale(1.05);
+}
+
+.logo__icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.logo__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.logo__brand {
+  font-family: var(--font-family-display);
+  font-weight: var(--font-weight-extrabold);
+  font-size: var(--font-size-xl);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+.logo__brand--light {
+  color: #FFFFFF !important;
+}
+
+.logo__brand--dark {
+  color: var(--color-neutral-900) !important;
+}
+
+.logo__tagline {
+  font-size: 10px;
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--letter-spacing-wider);
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+.logo__tagline--light {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.logo__tagline--dark {
+  color: var(--color-neutral-500) !important;
+}
+
+/* ── Size Variants ── */
+
+.logo--sm .logo__icon {
+  width: 32px;
+  height: 32px;
+}
+
+.logo--sm .logo__icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.logo--sm .logo__brand {
+  font-size: var(--font-size-lg);
+}
+
+.logo--lg .logo__icon {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-2xl);
+}
+
+.logo--lg .logo__icon svg {
+  width: 32px;
+  height: 32px;
+}
+
+.logo--lg .logo__brand {
+  font-size: var(--font-size-2xl);
+}

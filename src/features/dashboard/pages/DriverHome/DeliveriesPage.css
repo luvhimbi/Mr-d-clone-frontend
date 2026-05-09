@@ -1,0 +1,225 @@
+.deliveries-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.deliveries-header {
+  margin-bottom: var(--space-8);
+}
+
+.deliveries-header h1 {
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-3xl);
+  color: var(--color-neutral-900);
+  margin-bottom: var(--space-6);
+}
+
+.deliveries-tabs {
+  display: flex;
+  gap: var(--space-2);
+  background: var(--color-neutral-100);
+  padding: var(--space-1);
+  border-radius: var(--radius-xl);
+  width: fit-content;
+}
+
+.delivery-tab {
+  padding: var(--space-2) var(--space-6);
+  border-radius: var(--radius-lg);
+  border: none;
+  background: transparent;
+  color: var(--color-neutral-500);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  transition: all var(--duration-fast);
+}
+
+.delivery-tab.active {
+  background: white;
+  color: var(--color-primary-600);
+  box-shadow: var(--shadow-sm);
+}
+
+.deliveries-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.delivery-card {
+  background: white;
+  border-radius: var(--radius-2xl);
+  border: 1px solid var(--color-neutral-200);
+  overflow: hidden;
+  transition: transform var(--duration-fast);
+}
+
+.delivery-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.delivery-card-header {
+  padding: var(--space-4);
+  background: var(--color-neutral-50);
+  border-bottom: 1px solid var(--color-neutral-100);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delivery-order-info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.order-number {
+  font-family: var(--font-family-mono);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-neutral-900);
+}
+
+.order-status-badge {
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+  font-size: 10px;
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+}
+
+.status-pending { background: var(--color-warning-50); color: var(--color-warning-600); }
+.status-preparing { background: var(--color-info-50); color: var(--color-info-600); }
+.status-ready_for_pickup { background: var(--color-success-50); color: var(--color-success-600); }
+.status-out_for_delivery { background: var(--color-primary-50); color: var(--color-primary-600); }
+.status-delivered { background: var(--color-success-50); color: var(--color-success-600); }
+.status-cancelled { background: var(--color-error-50); color: var(--color-error-600); }
+
+.order-time {
+  font-size: var(--font-size-xs);
+  color: var(--color-neutral-500);
+}
+
+.delivery-card-body {
+  padding: var(--space-6);
+  position: relative;
+}
+
+.delivery-point {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+}
+
+.point-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.pin-merchant { background: var(--color-neutral-100); color: var(--color-neutral-600); }
+.pin-customer { background: var(--color-primary-50); color: var(--color-primary-600); }
+
+.point-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.point-label {
+  font-size: 10px;
+  color: var(--color-neutral-400);
+  text-transform: uppercase;
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 0.05em;
+}
+
+.point-value {
+  font-weight: var(--font-weight-medium);
+  color: var(--color-neutral-900);
+}
+
+.point-connector {
+  width: 1.5px;
+  height: 24px;
+  background: var(--color-neutral-200);
+  margin-left: 13px;
+  margin-top: 2px;
+  margin-bottom: 2px;
+}
+
+.delivery-card-footer {
+  padding: var(--space-4) var(--space-6);
+  border-top: 1px solid var(--color-neutral-100);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-summary {
+  display: flex;
+  flex-direction: column;
+}
+
+.order-summary span:first-child {
+  font-size: var(--font-size-xs);
+  color: var(--color-neutral-500);
+}
+
+.order-price {
+  font-weight: var(--font-weight-bold);
+  color: var(--color-neutral-900);
+}
+
+.status-update-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: var(--color-primary-600);
+  color: white;
+  border: none;
+  padding: var(--space-2) var(--space-5);
+  border-radius: var(--radius-lg);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+  transition: all var(--duration-fast);
+}
+
+.status-update-btn:hover {
+  background: var(--color-primary-700);
+  transform: translateX(2px);
+}
+
+.deliveries-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-20);
+  gap: var(--space-4);
+  color: var(--color-neutral-400);
+}
+
+.deliveries-empty {
+  text-align: center;
+  padding: var(--space-20);
+  background: white;
+  border-radius: var(--radius-2xl);
+  border: 1px dashed var(--color-neutral-300);
+}
+
+.deliveries-empty h3 {
+  margin-top: var(--space-4);
+  color: var(--color-neutral-900);
+}
+
+.deliveries-empty p {
+  color: var(--color-neutral-500);
+  max-width: 300px;
+  margin: 0 auto;
+}

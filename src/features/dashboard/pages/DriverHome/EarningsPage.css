@@ -1,0 +1,188 @@
+.earnings-page {
+  padding: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.earnings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.earnings-header h1 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--color-neutral-900);
+}
+
+.earnings-header p {
+  color: var(--color-neutral-500);
+  font-size: 0.9375rem;
+}
+
+.payout-method-pill {
+  background: var(--color-neutral-50);
+  padding: 0.5rem 1rem;
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 0.75rem;
+  color: var(--color-neutral-600);
+  border: 1px solid var(--color-neutral-100);
+}
+
+/* Stats Row */
+.earnings-stats-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
+}
+
+.stat-card-white {
+  background: var(--color-neutral-0);
+  border: 1px solid var(--color-neutral-100);
+  border-radius: 16px;
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  transition: all 0.2s ease;
+}
+
+.stat-card-white:hover {
+  border-color: var(--color-primary-200);
+  transform: translateY(-2px);
+}
+
+.stat-icon-blob {
+  width: 44px;
+  height: 44px;
+  background: var(--color-primary-50);
+  color: var(--color-primary-600);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-icon-blob.secondary {
+  background: var(--color-neutral-50);
+  color: var(--color-neutral-400);
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.6875rem;
+  color: var(--color-neutral-500);
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--color-neutral-900);
+  line-height: 1;
+}
+
+/* History Section */
+.earnings-section h2 {
+  font-size: 1.125rem;
+  font-weight: 800;
+  margin-bottom: 1.25rem;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.payout-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.payout-item {
+  background: var(--color-neutral-0);
+  border: 1px solid var(--color-neutral-100);
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.payout-date-box {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.payout-date-box svg {
+  color: var(--color-neutral-300);
+}
+
+.payout-date {
+  display: block;
+  font-weight: 700;
+  font-size: 0.9375rem;
+  color: var(--color-neutral-900);
+}
+
+.payout-time {
+  font-size: 0.75rem;
+  color: var(--color-neutral-400);
+}
+
+.payout-amount-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.payout-amt {
+  font-weight: 800;
+  font-size: 1rem;
+  color: var(--color-neutral-900);
+}
+
+.payout-status {
+  font-size: 0.625rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-success-600);
+}
+
+.view-all-link {
+  background: none;
+  border: none;
+  color: var(--color-primary-600);
+  font-weight: 700;
+  font-size: 0.75rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+/* Loading */
+.earnings-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 40vh;
+  gap: 1rem;
+  color: var(--color-neutral-500);
+}
+

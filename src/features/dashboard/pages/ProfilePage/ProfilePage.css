@@ -1,0 +1,338 @@
+/* ============================================================
+   PROFILE PAGE
+   ============================================================ */
+
+.profile-page {
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding-bottom: var(--space-12);
+}
+
+/* ── Header Card ── */
+
+.profile-header-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  background-color: var(--color-neutral-0);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-2xl);
+  padding: var(--space-6);
+}
+
+.profile-avatar {
+  width: 72px;
+  height: 72px;
+  background-color: var(--color-primary-50);
+  color: var(--color-primary-500);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profile-identity {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.profile-email {
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-neutral-900);
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.profile-sub-email {
+  font-size: var(--font-size-sm);
+  color: var(--color-neutral-500);
+  margin: 0;
+}
+
+.profile-role-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  background-color: var(--color-neutral-100);
+  color: var(--color-neutral-700);
+  padding: var(--space-1-5) var(--space-3);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  width: fit-content;
+}
+
+/* ── Sections ── */
+
+.profile-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.profile-section-title {
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-neutral-500);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wider);
+  margin: 0;
+  padding-left: var(--space-1);
+}
+
+/* ── Card ── */
+
+.profile-card {
+  background-color: var(--color-neutral-0);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+
+/* ── Info Row ── */
+
+.profile-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--color-neutral-100);
+}
+
+.profile-row:last-child {
+  border-bottom: none;
+}
+
+.profile-row-left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--color-neutral-700);
+}
+
+.profile-row-label {
+  margin: 0;
+  font-size: var(--font-size-xs);
+  color: var(--color-neutral-500);
+}
+
+.profile-row-value {
+  margin: 0;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-neutral-900);
+}
+
+/* ── Action Row (clickable) ── */
+
+.profile-action-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--color-neutral-100);
+  width: 100%;
+  background: none;
+  border-left: none;
+  border-right: none;
+  border-top: none;
+  cursor: pointer;
+  color: var(--color-neutral-700);
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  transition: background-color var(--duration-fast) var(--ease-out);
+}
+
+.profile-action-row:last-child {
+  border-bottom: none;
+}
+
+.profile-action-row:hover {
+  background-color: var(--color-neutral-50);
+}
+
+/* ── Logout ── */
+
+.profile-logout-section {
+  padding-top: var(--space-4);
+}
+
+/* ── Theme Pill ── */
+
+.theme-pill {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--color-neutral-100);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+}
+
+.theme-pill-label {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-neutral-600);
+}
+
+/* ── Address Management ── */
+
+.profile-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: var(--space-1);
+}
+
+.profile-add-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1-5);
+  background: none;
+  border: none;
+  color: var(--color-primary-500);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-md);
+  transition: all var(--duration-fast) var(--ease-out);
+}
+
+.profile-add-btn:hover {
+  background-color: var(--color-primary-50);
+}
+
+.profile-address-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--color-neutral-100);
+}
+
+.profile-address-row:last-child {
+  border-bottom: none;
+}
+
+.profile-address-main {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.profile-address-icon {
+  width: 36px;
+  height: 36px;
+  background-color: var(--color-neutral-100);
+  color: var(--color-neutral-500);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: var(--space-0-5);
+}
+
+.profile-address-row:has(.default-badge) .profile-address-icon {
+  background-color: var(--color-primary-50);
+  color: var(--color-primary-500);
+}
+
+.profile-address-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.profile-address-street {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-neutral-900);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.default-badge {
+  font-size: 10px;
+  font-weight: var(--font-weight-extrabold);
+  background-color: var(--color-primary-500);
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+}
+
+.profile-address-details {
+  font-size: var(--font-size-xs);
+  color: var(--color-neutral-500);
+  margin: var(--space-1) 0 0;
+  line-height: 1.4;
+}
+
+.profile-address-actions {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.profile-addr-action-btn {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  border-radius: var(--radius-lg);
+  color: var(--color-neutral-400);
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-out);
+}
+
+.profile-addr-action-btn:hover {
+  background-color: var(--color-neutral-100);
+  color: var(--color-neutral-900);
+}
+
+.profile-addr-action-btn.delete:hover {
+  background-color: var(--color-error-50);
+  color: var(--color-error-500);
+}
+
+.profile-empty-row,
+.profile-loader-row {
+  padding: var(--space-10) var(--space-5);
+  text-align: center;
+  font-size: var(--font-size-sm);
+  color: var(--color-neutral-400);
+}
+
+/* ── SweetAlert Overrides ── */
+
+.swal-custom-popup {
+  border-radius: var(--radius-2xl) !important;
+  font-family: var(--font-family-primary) !important;
+}
+
+.swal-confirm-btn {
+  border-radius: var(--radius-lg) !important;
+}
+
+.swal-cancel-btn {
+  border-radius: var(--radius-lg) !important;
+}

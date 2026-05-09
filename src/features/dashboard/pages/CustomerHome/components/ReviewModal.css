@@ -1,0 +1,154 @@
+.review-modal {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  border-radius: var(--radius-3xl);
+  padding: var(--space-8);
+  position: relative;
+  box-shadow: var(--shadow-2xl);
+}
+
+.review-modal-header {
+  text-align: center;
+  margin-bottom: var(--space-8);
+}
+
+.review-icon-circle {
+  width: 60px;
+  height: 60px;
+  background: var(--color-primary-50);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--space-4);
+}
+
+.review-modal-header h2 {
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-2xl);
+  color: var(--color-neutral-900);
+  margin-bottom: var(--space-2);
+}
+
+.review-modal-header p {
+  color: var(--color-neutral-500);
+  font-size: var(--font-size-sm);
+}
+
+.star-rating-group {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-8);
+}
+
+.star-btn {
+  background: none;
+  border: none;
+  color: var(--color-neutral-200);
+  cursor: pointer;
+  transition: all var(--duration-fast);
+  padding: var(--space-1);
+}
+
+.star-btn.active {
+  color: var(--color-primary-500);
+  transform: scale(1.1);
+}
+
+.star-btn:hover {
+  transform: scale(1.2);
+}
+
+.comment-group {
+  margin-bottom: var(--space-8);
+}
+
+.comment-group label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  color: var(--color-neutral-700);
+  margin-bottom: var(--space-3);
+}
+
+.comment-group textarea {
+  width: 100%;
+  padding: var(--space-4);
+  border: 1.5px solid var(--color-neutral-100);
+  border-radius: var(--radius-xl);
+  font-family: inherit;
+  font-size: var(--font-size-sm);
+  resize: none;
+  transition: all var(--duration-fast);
+  background: var(--color-neutral-50);
+}
+
+.comment-group textarea:focus {
+  outline: none;
+  border-color: var(--color-primary-500);
+  background: white;
+  box-shadow: 0 0 0 4px var(--color-primary-50);
+}
+
+.submit-review-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  background: var(--color-neutral-900);
+  color: white;
+  border: none;
+  padding: var(--space-4);
+  border-radius: var(--radius-xl);
+  font-weight: 700;
+  font-size: var(--font-size-md);
+  cursor: pointer;
+  transition: all var(--duration-fast);
+}
+
+.submit-review-btn:hover:not(:disabled) {
+  background: var(--color-primary-600);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.submit-review-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Modal Shared */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: var(--space-4);
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: var(--space-6);
+  right: var(--space-6);
+  background: none;
+  border: none;
+  color: var(--color-neutral-400);
+  cursor: pointer;
+  padding: var(--space-1);
+}
+
+.modal-close-btn:hover {
+  color: var(--color-neutral-900);
+}

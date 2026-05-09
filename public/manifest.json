@@ -1,0 +1,15 @@
+{
+  "short_name": "Mr D",
+  "name": "Mr D Delivery",
+  "icons": [
+    {
+      "src": "/images/favicon.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#E8372C",
+  "background_color": "#ffffff"
+}

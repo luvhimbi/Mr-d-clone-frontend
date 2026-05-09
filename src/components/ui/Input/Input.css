@@ -1,0 +1,191 @@
+/* ============================================================
+   INPUT COMPONENT STYLES
+   Covers text, email, password, tel inputs + textarea
+   ============================================================ */
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1-5);
+}
+
+.form-field__label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-neutral-700);
+  line-height: var(--line-height-normal);
+}
+
+.form-field__label--required::after {
+  content: ' *';
+  color: var(--color-error-500);
+}
+
+.form-field__input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.form-field__input {
+  width: 100%;
+  height: 46px;
+  padding: 0 var(--space-4);
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-base);
+  color: var(--color-neutral-900);
+  background-color: var(--color-neutral-0);
+  border: 1.5px solid var(--color-neutral-300);
+  border-radius: var(--radius-lg);
+  outline: none;
+  transition:
+    border-color var(--duration-fast) var(--ease-default),
+    box-shadow var(--duration-fast) var(--ease-default),
+    background-color var(--duration-fast) var(--ease-default);
+}
+
+.form-field__input::placeholder {
+  color: var(--color-neutral-400);
+}
+
+.form-field__input:hover:not(:focus):not(:disabled) {
+  border-color: var(--color-neutral-400);
+}
+
+.form-field__input:focus {
+  border-color: var(--color-primary-500);
+  box-shadow: var(--shadow-focus);
+}
+
+.form-field__input:disabled {
+  background-color: var(--color-neutral-100);
+  color: var(--color-neutral-500);
+  cursor: not-allowed;
+}
+
+/* Error state */
+.form-field__input--error {
+  border-color: var(--color-error-500);
+}
+
+.form-field__input--error:focus {
+  box-shadow: var(--shadow-focus-error);
+}
+
+/* With icon */
+.form-field__input--with-left-icon {
+  padding-left: var(--space-10);
+}
+
+.form-field__input--with-right-icon {
+  padding-right: var(--space-10);
+}
+
+/* Icons */
+.form-field__icon {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  color: var(--color-neutral-400);
+  pointer-events: none;
+}
+
+.form-field__icon--left {
+  left: var(--space-3-5);
+}
+
+.form-field__icon--right {
+  right: var(--space-3-5);
+}
+
+/* Clickable icon (e.g., password toggle) */
+.form-field__icon-btn {
+  position: absolute;
+  right: var(--space-3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  background: none;
+  border: none;
+  border-radius: var(--radius-sm);
+  color: var(--color-neutral-500);
+  cursor: pointer;
+  transition: color var(--duration-fast) var(--ease-default);
+}
+
+.form-field__icon-btn:hover {
+  color: var(--color-neutral-700);
+}
+
+/* Error message */
+.form-field__error {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--font-size-xs);
+  color: var(--color-error-500);
+  line-height: var(--line-height-normal);
+  animation: field-error-enter var(--duration-fast) var(--ease-out);
+}
+
+@keyframes field-error-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Helper text */
+.form-field__helper {
+  font-size: var(--font-size-xs);
+  color: var(--color-neutral-500);
+  line-height: var(--line-height-normal);
+}
+
+/* Textarea */
+.form-field__textarea {
+  min-height: 100px;
+  padding: var(--space-3) var(--space-4);
+  resize: vertical;
+  height: auto;
+}
+
+/* Password strength meter */
+.password-strength {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.password-strength__bars {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.password-strength__bar {
+  height: 3px;
+  flex: 1;
+  border-radius: var(--radius-full);
+  background-color: var(--color-neutral-200);
+  transition: background-color var(--duration-fast) var(--ease-default);
+}
+
+.password-strength__bar--active {
+  background-color: var(--color-neutral-400);
+}
+
+.password-strength__label {
+  font-size: 11px;
+  font-weight: var(--font-weight-medium);
+  text-align: right;
+}

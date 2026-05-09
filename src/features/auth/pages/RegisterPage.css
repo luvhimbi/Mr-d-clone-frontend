@@ -1,0 +1,356 @@
+/* ============================================================
+   REGISTER PAGE STYLES
+   ============================================================ */
+
+.register-page {
+  animation: reg-enter var(--duration-moderate) var(--ease-out);
+}
+
+@keyframes reg-enter {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.register-page__role-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wider);
+  margin-bottom: var(--space-4);
+}
+
+.register-page__role-badge--customer {
+  background-color: var(--color-primary-50);
+  color: var(--color-primary-600);
+}
+
+.register-page__role-badge--merchant {
+  background-color: var(--color-success-50);
+  color: var(--color-success-600);
+}
+
+.register-page__role-badge--driver {
+  background-color: var(--color-info-50);
+  color: var(--color-info-600);
+}
+
+.register-page__role-badge--admin {
+  background-color: var(--color-warning-50);
+  color: var(--color-warning-600);
+}
+
+.register-page__title {
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-neutral-900);
+  margin-bottom: var(--space-1-5);
+}
+
+.register-page__subtitle {
+  font-size: var(--font-size-base);
+  color: var(--color-neutral-500);
+  margin-bottom: var(--space-6);
+}
+
+/* ── Steps ── */
+
+.register-page__steps {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+}
+
+.register-page__step {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.register-page__step-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  border: 2px solid var(--color-neutral-300);
+  color: var(--color-neutral-400);
+  transition: all var(--duration-fast) var(--ease-default);
+}
+
+.register-page__step-circle--active {
+  border-color: var(--color-primary-500);
+  background-color: var(--color-primary-500);
+  color: var(--color-neutral-0);
+}
+
+.register-page__step-circle--completed {
+  border-color: var(--color-success-500);
+  background-color: var(--color-success-500);
+  color: var(--color-neutral-0);
+}
+
+.register-page__step-label {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-neutral-400);
+}
+
+.register-page__step-label--active {
+  color: var(--color-neutral-800);
+}
+
+.register-page__step-connector {
+  flex: 1;
+  height: 2px;
+  background-color: var(--color-neutral-200);
+  border-radius: var(--radius-full);
+}
+
+.register-page__step-connector--completed {
+  background-color: var(--color-success-500);
+}
+
+/* ── Form ── */
+
+.register-page__form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7);
+}
+
+.register-page__section {
+  animation: section-enter var(--duration-normal) var(--ease-out);
+}
+
+@keyframes section-enter {
+  from { opacity: 0; transform: translateX(8px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.register-page__section-title {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-neutral-700);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wide);
+  margin-bottom: var(--space-4);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--color-neutral-150);
+}
+
+.register-page__row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 480px) {
+  .register-page__row--2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ── Textarea ── */
+
+.register-page__textarea {
+  width: 100%;
+  min-height: 90px;
+  padding: var(--space-3) var(--space-4);
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-base);
+  color: var(--color-neutral-900);
+  background-color: var(--color-neutral-0);
+  border: 1.5px solid var(--color-neutral-300);
+  border-radius: var(--radius-lg);
+  outline: none;
+  resize: vertical;
+  transition:
+    border-color var(--duration-fast) var(--ease-default),
+    box-shadow var(--duration-fast) var(--ease-default);
+}
+
+.register-page__textarea::placeholder {
+  color: var(--color-neutral-400);
+}
+
+.register-page__textarea:hover:not(:focus) {
+  border-color: var(--color-neutral-400);
+}
+
+.register-page__textarea:focus {
+  border-color: var(--color-primary-500);
+  box-shadow: var(--shadow-focus);
+}
+
+.register-page__textarea--error {
+  border-color: var(--color-error-500);
+}
+
+/* ── Terms ── */
+
+.register-page__terms {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2-5);
+}
+
+.register-page__terms input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  accent-color: var(--color-primary-500);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.register-page__terms-text {
+  font-size: var(--font-size-sm);
+  color: var(--color-neutral-600);
+  line-height: var(--line-height-normal);
+}
+
+.register-page__terms-link {
+  color: var(--color-primary-500);
+  text-decoration: none;
+  font-weight: var(--font-weight-medium);
+}
+
+.register-page__terms-link:hover {
+  text-decoration: underline;
+}
+
+/* ── Actions ── */
+
+.register-page__actions {
+  display: flex;
+  gap: var(--space-3);
+}
+
+/* ── Login CTA ── */
+
+.register-page__login-cta {
+  text-align: center;
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-neutral-150);
+  margin-top: var(--space-6);
+}
+
+.register-page__login-text {
+  font-size: var(--font-size-sm);
+  color: var(--color-neutral-500);
+}
+
+.register-page__login-link {
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary-500);
+  text-decoration: none;
+}
+
+.register-page__login-link:hover {
+  color: var(--color-primary-600);
+  text-decoration: underline;
+}
+
+/* ── Error Alert ── */
+
+.register-page__alert {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-3-5) var(--space-4);
+  background-color: var(--color-error-50);
+  border: 1px solid var(--color-error-100);
+  border-radius: var(--radius-lg);
+  animation: reg-enter var(--duration-fast) var(--ease-out);
+}
+
+.register-page__alert-icon {
+  flex-shrink: 0;
+  color: var(--color-error-500);
+  margin-top: 1px;
+}
+
+.register-page__alert-text {
+  font-size: var(--font-size-sm);
+  color: var(--color-error-600);
+  line-height: var(--line-height-normal);
+}
+
+/* ── Success State ── */
+
+.register-page__success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-10) 0;
+  animation: reg-enter var(--duration-moderate) var(--ease-out);
+}
+
+.register-page__success-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-success-50);
+  color: var(--color-success-500);
+  margin-bottom: var(--space-5);
+  animation: success-pop var(--duration-slow) var(--ease-spring);
+}
+
+@keyframes success-pop {
+  0% { transform: scale(0); }
+  60% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+.register-page__success-title {
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-neutral-900);
+  margin-bottom: var(--space-2);
+}
+
+.register-page__success-message {
+  font-size: var(--font-size-base);
+  color: var(--color-neutral-500);
+  line-height: var(--line-height-relaxed);
+  max-width: 340px;
+  margin-bottom: var(--space-8);
+}
+
+/* ── Address Group ── */
+
+.register-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+  width: 100%;
+}
+
+.register-field-label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-neutral-700);
+}
+
+.input-error {
+  font-size: var(--font-size-xs);
+  color: var(--color-error-500);
+  margin-top: var(--space-1);
+}
+
